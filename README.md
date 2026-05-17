@@ -2,6 +2,12 @@
 
 Interactive terminal ASCII art generator.
 
+## Install
+
+```bash
+pip install pyfiglet rich pyperclip
+```
+
 ## Run
 
 ```bash
